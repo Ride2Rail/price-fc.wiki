@@ -26,7 +26,7 @@ The "price-fc" feature collector is  a module of the **Ride2Rail Offer Categoriz
 ***Phase IV:*** Storing of the results produced by "price-fc" to cache. A dedicated procedure defined for
             this purpose in the unit ***"cache_operations.py"*** is utilized.
 
-## Configuration
+# Configuration
 
 The following values of parameters can be defined in the configuration file ***"price.conf"***.
 
