@@ -32,7 +32,7 @@ The following values of parameters can be defined in the configuration file ***"
 
 Section ***"running"***:
 - ***"verbose"*** - if value __"1"__ is used, then feature collector is run in the verbose mode,
-- ***"scores"*** - if  value __"minmax_score"__ is used, the minmax approach is used for normalization of weights, otherwise, the z-score approach is used. 
+- ***"scores"*** - if  value __"minmax_score"__ is used, the minmax approach is used for normalization of weights, otherwise, the __"z-score"__ approach is used. 
 
 Section ***"cache"***: 
 - ***"host"*** - host address where the cache service that should be accessed by ***"price-fc"*** feature collector is available
