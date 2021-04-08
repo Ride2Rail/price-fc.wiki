@@ -3,7 +3,7 @@
 
 ***Date:*** 08.04.2021
 
-***Authors:*** Ľuboš Buzna (lubos.buzna@fri.uniza.sk); Milan Straka (milan.straka@fri.uniza.sk)
+***Authors:*** Ľuboš Buzna; Milan Straka
 
 ***Address:*** University of Žilina, Univerzitná 8215/1, 010 26 Žilina, Slovakia
 # Description 
