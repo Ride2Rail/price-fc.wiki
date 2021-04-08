@@ -3,7 +3,7 @@
 
 ***Date:*** 08.04.2021
 
-***Authors:*** Ľuboš Buzna ([https://github.com/lubos31262](https://github.com/lubos31262)); Milan Straka ([https://github.com/bioticek](https://github.com/bioticek))
+***Authors:***  [Ľuboš Buzna](https://github.com/lubos31262); [Milan Straka](https://github.com/bioticek)
 
 ***Address:*** University of Žilina, Univerzitná 8215/1, 010 26 Žilina, Slovakia
 # Description 
