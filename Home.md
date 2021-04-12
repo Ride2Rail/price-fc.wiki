@@ -14,7 +14,7 @@ The "price-fc" feature collector is  a module of the **Ride2Rail Offer Categoriz
 **Computation is composed of four phases:**
 
 ***Phase I:***   Extraction of data required by price-fc feature collector from the cache. A dedicated procedure defined for
-            this purpose from the unit ***"[cache_operations.py](https://github.com/Ride2Rail/price-fc/wiki/Exchage-rates-API)"*** is utilized.
+            this purpose from the unit ***"[cache_operations.py](https://github.com/Ride2Rail/r2r-offer-utils/blob/main/r2r_offer_utils/cache_operations.py)"*** is utilized.
 
 ***Phase II:***  Use of the external service to convert prices to EUR (if needed). A class collecting external data has been
             implemented in the module ***"[exchange_rates.py](https://github.com/Ride2Rail/price-fc/blob/main/exchangeratesAPI/exchange_rates.py)"***.
