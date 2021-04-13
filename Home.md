@@ -39,7 +39,7 @@ Section ***"cache"***:
 - ***"host"*** - host address where the cache service that should be accessed by ***"price-fc"*** feature collector is available
 - ***"port"*** - port number where the cache service that should be accessed used by ***"price-fc"*** feature collector is available
 
-**Example of the configuration file ** ***"price.conf"***:
+** Example of the configuration file ** ***"price.conf"***:
 ```bash
 [service]
 name = price
