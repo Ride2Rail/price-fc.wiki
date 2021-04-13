@@ -39,6 +39,21 @@ Section ***"cache"***:
 - ***"host"*** - host address where the cache service that should be accessed by ***"price-fc"*** feature collector is available
 - ***"port"*** - port number where the cache service that should be accessed used by ***"price-fc"*** feature collector is available
 
+```bash
+[service]
+name = price
+type = feature collector
+developed_by = Lubos Buzna <lubos(dot)buzna(at)fri(dot)uniza(dot)sk> and Milan Straka<milan(dot)straka(at)fri(dot)uniza(dot)sk>
+
+[running]
+verbose = 1
+scores  = minmax_scores
+
+[cache]
+host = cache
+port = 6379
+```
+
 # Usage
 ### Local development (debug on)
 ```bash
