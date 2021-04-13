@@ -44,7 +44,7 @@ Section ***"cache"***:
 [service]
 name = price
 type = feature collector
-developed_by = Lubos Buzna <lubos(dot)buzna(at)fri(dot)uniza(dot)sk> and Milan Straka<milan(dot)straka(at)fri(dot)uniza(dot)sk>
+developed_by = Lubos Buzna <https://github.com/lubos31262> and Milan Straka<https://github.com/bioticek>
 
 [running]
 verbose = 1
