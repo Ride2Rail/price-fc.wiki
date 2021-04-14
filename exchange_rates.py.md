@@ -64,12 +64,12 @@ Example of the XML file:
 ```Python
 def __init__(self):
 ``` 
-Constructor reading exchange rates from the ECB website and compiling dictionary of exchange rates.
+Constructor reading exchange rates from the ECB service and compiling dictionary of exchange rates.
 
 ```Python
 def read_data(self):
 ``` 
-Method reading exchange rates from the ECB website and compiling a dictionary of exchange rates. The date-time when the update of exchange rates was done is recorded. If the reading of exchange rates from the ECB service fails a warning message is logged.
+Method reading exchange rates from the ECB srvice and compiling a dictionary of exchange rates. The current date-time when the update of exchange rates is done is recorded. If the reading of exchange rates from the ECB service fails a warning message is logged.
 
 ```Python
 def is_currency_supported(self, currency):
