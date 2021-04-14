@@ -2,7 +2,54 @@
 
 # Description 
 
-Python script ***"exchange_rates.py"*** implements class called***exchange_rates*** maintaining information about the exchange rates that are used to convert prices to EUR.
+Python script ***"exchange_rates.py"*** implements class called***exchange_rates*** maintaining information about the exchange rates that are used to convert prices to EUR. The information about the change rates is downloaded from the service provided by the European Central Bank that is available on the link [https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml). 
+
+### Example of the XML file downloaded from [https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml).
+
+```xml
+<gesmes:Envelope xmlns:gesmes="http://www.gesmes.org/xml/2002-08-01" xmlns="http://www.ecb.int/vocabulary/2002-08-01/eurofxref">
+<gesmes:subject>Reference rates</gesmes:subject>
+<gesmes:Sender>
+<gesmes:name>European Central Bank</gesmes:name>
+</gesmes:Sender>
+<Cube>
+<Cube time="2021-04-13">
+<Cube currency="USD" rate="1.1896"/>
+<Cube currency="JPY" rate="130.23"/>
+<Cube currency="BGN" rate="1.9558"/>
+<Cube currency="CZK" rate="26.016"/>
+<Cube currency="DKK" rate="7.4374"/>
+<Cube currency="GBP" rate="0.86698"/>
+<Cube currency="HUF" rate="359.44"/>
+<Cube currency="PLN" rate="4.5668"/>
+<Cube currency="RON" rate="4.9223"/>
+<Cube currency="SEK" rate="10.2110"/>
+<Cube currency="CHF" rate="1.1001"/>
+<Cube currency="ISK" rate="151.90"/>
+<Cube currency="NOK" rate="10.1675"/>
+<Cube currency="HRK" rate="7.5695"/>
+<Cube currency="RUB" rate="91.8450"/>
+<Cube currency="TRY" rate="9.6893"/>
+<Cube currency="AUD" rate="1.5652"/>
+<Cube currency="BRL" rate="6.8216"/>
+<Cube currency="CAD" rate="1.5006"/>
+<Cube currency="CNY" rate="7.7905"/>
+<Cube currency="HKD" rate="9.2477"/>
+<Cube currency="IDR" rate="17431.21"/>
+<Cube currency="ILS" rate="3.9300"/>
+<Cube currency="INR" rate="89.7215"/>
+<Cube currency="KRW" rate="1337.32"/>
+<Cube currency="MXN" rate="24.0251"/>
+<Cube currency="MYR" rate="4.9190"/>
+<Cube currency="NZD" rate="1.6946"/>
+<Cube currency="PHP" rate="57.854"/>
+<Cube currency="SGD" rate="1.5981"/>
+<Cube currency="THB" rate="37.579"/>
+<Cube currency="ZAR" rate="17.4228"/>
+</Cube>
+</Cube>
+</gesmes:Envelope>
+``` 
 
 ## Class Attributes
 
