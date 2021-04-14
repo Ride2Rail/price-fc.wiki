@@ -2,9 +2,9 @@
 
 # Description 
 
-Python script ***"exchange_rates.py"*** implements class called***exchange_rates*** maintaining information about the exchange rates that are used to convert prices to EUR. The information about the change rates is downloaded from the service provided by the European Central Bank that is available on the link [https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml). 
+Python script ***"exchange_rates.py"*** implements class called ***exchange_rates*** maintaining information about the exchange rates that are used to convert prices to EUR. The information about the change rates is downloaded from the service provided by the European Central Bank that is available on the link [https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml). 
 
-### Example of the XML file downloaded from [https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml).
+Example of the XML file downloaded from [https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml):
 
 ```xml
 <gesmes:Envelope xmlns:gesmes="http://www.gesmes.org/xml/2002-08-01" xmlns="http://www.ecb.int/vocabulary/2002-08-01/eurofxref">
