@@ -60,7 +60,7 @@ Example of the XML file:
     date  = None
 ``` 
 
-## Class methods
+## Class Methods
 ```Python
 def __init__(self):
 ``` 
