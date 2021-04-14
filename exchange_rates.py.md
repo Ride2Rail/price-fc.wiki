@@ -2,7 +2,7 @@
 
 # Description 
 
-Python script ***"exchange_rates.py"*** implements class called ***exchange_rates*** maintaining information about the exchange rates that are used to convert prices to EUR. The latest information about the change rates is downloaded from the service provided by the European Central Bank that is available on the link [https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml). 
+Python script ***"exchange_rates.py"*** implements class called ***exchange_rates*** maintaining information about the exchange rates that are used to convert prices to EUR. The latest information about the exchange rates is downloaded from the service provided by the European Central Bank (ECB) available on the link [https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml). 
 
 Example of the XML file:
 
@@ -61,3 +61,29 @@ Example of the XML file:
 ``` 
 
 ## Class methods
+```Python
+def __init__(self):
+``` 
+Constructor reading exchange rates from the ECB website and compiling dictionary of exchange rates.
+
+```Python
+def read_data(self):
+``` 
+Method reading exchange rates from the ECB website and compiling a dictionary of exchange rates. The date-time when the update of exchange rates was done is recorded. If the reading of exchange rates from the ECB service fails a warning message is logged.
+
+```Python
+def is_currency_supported(self, currency):
+``` 
+Method returning True if provided currency is supported and False otherwise.
+
+```Python
+def get_rate(self, currency):
+``` 
+Method returning exchange rate for a currency that is given as an argument. The date-time of the last update of exchange rates is compared with the current date-time and if they are different exchange rates are first updated.
+
+```Python
+def print(self):
+``` 
+Method printing the dictionary with exchange rates on the screen.
+
+
