@@ -1,7 +1,7 @@
 # Feature collector "price-fc"
 ***Version:*** 1.0
 
-***Date:*** 08.04.2021
+***Date:*** 14.04.2021
 
 ***Authors:***  [Ľuboš Buzna](https://github.com/lubos31262); [Milan Straka](https://github.com/bioticek)
 
