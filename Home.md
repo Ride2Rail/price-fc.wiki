@@ -8,8 +8,7 @@
 ***Address:*** University of Žilina, Univerzitná 8215/1, 010 26 Žilina, Slovakia
 # Description 
 
-The "price-fc" feature collector is  a module of the **Ride2Rail Offer Categorizer** responsible for the computation of the following determinant factors: ***"total_price"***, ***"ticket_coverage"*** and
- ***"can_share_cost"***.
+The "price-fc" feature collector is  a module of the **Ride2Rail Offer Categorizer** responsible for the computation of the following determinant factors: ***"total_price"***, ***"ticket_coverage"*** and  ***"can_share_cost"***. Computation is executed from***"[price.py](https://github.com/Ride2Rail/price-fc/blob/main/price.py) by running the procedure ***extract()*** which is binded under the name ***compute*** with URL using **[FLASK](https://flask.palletsprojects.com)***.
 
 **Computation is composed of four phases:**
 
