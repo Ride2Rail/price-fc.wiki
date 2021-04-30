@@ -56,6 +56,9 @@ port = 6379
 
 # Usage
 ### Local development (debug on)
+
+The feature collector "price-fc" can be launched from the terminal locally by running the script "price.py":
+
 ```bash
 $ python3 price.py
  * Serving Flask app "price" (lazy loading)
@@ -67,6 +70,11 @@ $ python3 price.py
  * Debugger PIN: 441-842-797
 ```
 
+Moreover, the repository contains also configuration files required to launch the feature collector in Docker from the terminal by the command docker-compose up:
+
+
+
+To make a request (i.e. to calculate values of determinant factors assigned to the "price-fc" feature collector for a given mobility request defined by a request_id) the command curl can be used:
 ### Example Request
 ```bash
 $ curl --header 'Content-Type: application/json' \
