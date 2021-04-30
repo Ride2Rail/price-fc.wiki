@@ -85,8 +85,8 @@ price_fc    |  * Debugger is active!
 price_fc    |  * Debugger PIN: 250-384-212
 ```
 
-To make a request (i.e. to calculate values of determinant factors assigned to the "price-fc" feature collector for a given mobility request defined by a request_id) the command curl can be used:
 ### Example Request
+To make a request (i.e. to calculate values of determinant factors assigned to the "price-fc" feature collector for a given mobility request defined by a request_id) the command curl can be used:
 ```bash
 $ curl --header 'Content-Type: application/json' \
        --request POST  \
